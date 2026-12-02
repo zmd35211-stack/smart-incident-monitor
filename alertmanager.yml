@@ -1,0 +1,11 @@
+﻿route:
+  receiver: "auto-healer"
+  group_wait: 5s
+  group_interval: 30s
+  repeat_interval: 1h
+
+receivers:
+  - name: "auto-healer"
+    webhook_configs:
+      - url: "http://healer:8080/alerts"
+        send_resolved: false

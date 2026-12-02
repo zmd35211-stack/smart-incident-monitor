@@ -1,0 +1,11 @@
+﻿groups:
+  - name: smart-incident-monitor
+    rules:
+      - alert: SmartIncidentAppUnhealthy
+        expr: app_health_status == 0
+        for: 1m
+        labels:
+          severity: critical
+        annotations:
+          summary: "Smart Incident Monitor is unhealthy"
+          description: "The application health metric has been 0 for more than 1 minute."
