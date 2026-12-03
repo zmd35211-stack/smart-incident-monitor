@@ -108,10 +108,6 @@ docker ps
 - Improved recovery automation
 - Cloud deployment on AWS
 
-## 👨‍💻 Author
-
-**Zeeshan**
-
 GitHub: [zmd35211-stack](https://github.com/zmd35211-stack)
 
 Project Repository: [Smart Incident Monitor](https://github.com/zmd35211-stack/smart-incident-monitor)
